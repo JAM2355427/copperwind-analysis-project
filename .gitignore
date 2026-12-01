@@ -1,0 +1,7 @@
+# git no touchy
+.ipynb_checkpoints/
+__pycache__
+.DS_Store
+Thumbs.db
+.env
+credentials.json
