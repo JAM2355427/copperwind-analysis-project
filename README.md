@@ -1,10 +1,10 @@
 # Copperwind Analysis Project
 (project analysis paragraph goes here)
 ## Analysis Question
-[Your question, in one sentence.]
+How does the satisfaction rating response rate differ between after-hours and business-hours tickets, and what might explain it?
 ## Data Sources
-* **[Dataset name]**: [who published it], accessed [date].
-[Link or file location]. License: [license or terms].
+Copperwind Tickets: Jorge Vega, accessed December 2026.
+(../assets/code/chapter-12/copperwind_tickets_full.csv). License: [license or terms].
 See `data/README.md` for the full data description and its limits.
 ## How to Run This Project
 1. Clone or download this repository.
@@ -34,3 +34,6 @@ portfolio-project/
 ## Author
 James Hutchison, December 2026. Built for CIS215 Foundations of Data
 Analytics at Phoenix College.
+
+## AI Usage Disclosure
+I used Claude Sonnet 5.5 and Claude Opus 5.5 on my Claude Pro account to assist in the completion of this project.
