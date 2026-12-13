@@ -12,12 +12,12 @@ See `data/README.md` for the full data description and its limits.
 3. Open `notebooks/analysis.ipynb` in JupyterLab.
 4. Choose **Kernel > Restart Kernel and Run All Cells**.
 ## Key Findings
-* [Finding 1, with a number in it.]
-* [Finding 2, with a number in it.]
-* [Finding 3, with a number in it.]
+* 91.9% of business-hours tickets (582 of 633) have a satisfaction rating, compared with 65.2% of after-hours tickets (174 of 267), a gap of about 27 percentage points.
+* The gap shows up in every ticket category and in all 10 quarters from 2024 to 2026, and it is about the same for both teams, so it is not caused by one team, priority level or time period. The median resolution time is 3.1 hours in both groups.
+* After-hours customers supply only 23.0% of the ratings but open 29.7% of the tickets, and clients who use after-hours support more answer the survey less (correlation -0.46 across 40 clients), so the overall average rating of 3.81 leans toward business-hours customers.
 ## Limitations and Future Work
 * The data is synthetic and was generated so that satisfaction ratings are missing more often on after-hours tickets. This analysis can demonstrate that response bias, but it cannot reveal a real-world cause for it.
-* [What you would do next with more time or more data.]
+* With more time I would use the clients file (industry, size and contract tier) and the technician roster (capacity and certification) to test whether they explain the gap, and run a statistical test to confirm the differences are not due to chance. With more data I would want records of how and when each survey was sent, plus a measure of the full time customers wait, since `resolution_hours` appears to count working time only.
 ## Project Structure
 ```
 portfolio-project/
