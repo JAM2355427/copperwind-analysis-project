@@ -1,7 +1,25 @@
-# git no touchy
+# Jupyter and Python
 .ipynb_checkpoints/
-__pycache__
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# Secrets and credentials (never commit these)
 .env
+.env.*
 credentials.json
+*.pem
+*.key
+
+# Editor and tool settings (can contain local paths and account details)
+.vscode/
+.idea/
+.claude/
