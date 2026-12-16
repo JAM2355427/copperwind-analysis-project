@@ -54,3 +54,10 @@ is used. Results grouped by technician or client should not be read as
 judgments about real people or businesses. Because satisfaction ratings are
 missing more often for after-hours tickets, the scores should not be used on
 their own to judge service quality or staff performance.
+
+## Consent
+
+Because the records are synthetic, no real person was surveyed or asked for
+consent. With real ticket data, clients and technicians should be told how
+ticket records and survey answers are used, and answering the survey should
+stay optional.
