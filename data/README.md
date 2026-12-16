@@ -37,7 +37,7 @@ dictionary.
 
 ```python
 df_tickets = pd.read_csv(
-    'assets/code/chapter-12/copperwind_tickets_full.csv'
+    'data/raw/copperwind_tickets_full.csv'
 )
 ```
 
@@ -45,4 +45,12 @@ df_tickets = pd.read_csv(
 seed 215, byte-identical on rerun). Copperwind IT Services is a
 fictional company created for this textbook. All names, clients, and
 records are synthetic. Any resemblance to a real company or person is
-coincidental.
+coincidental. Accessed December 2026.
+
+## Ethics
+
+All names, clients and records are synthetic, so no real person's information
+is used. Results grouped by technician or client should not be read as
+judgments about real people or businesses. Because satisfaction ratings are
+missing more often for after-hours tickets, the scores should not be used on
+their own to judge service quality or staff performance.
